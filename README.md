@@ -6,6 +6,9 @@ Extend paired invoice quantities and prices in integer minor units. This Blyx li
 
 Partial payments and overpayments must remain distinguishable when an invoice is reconciled. [GnuCash, accounts receivable](https://www.gnucash.org/docs/v5/C/gnucash-guide/bus_ar.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-lineamount](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-lineamount.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-lineamount)
+
 ## Install and run
 
 Install [Blyx 0.2.1](https://www.blyx-lang.space/download) with a Rust toolchain and host linker for native builds.
